@@ -1,4 +1,4 @@
-These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements).
+These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-servicedesk-community/wiki/Server-Requirements).
 
 CLI Installer will work only for Faveo Helpdesk Community version 1.9.10 or higher
 
