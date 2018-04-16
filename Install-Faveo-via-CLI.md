@@ -48,5 +48,5 @@ On screen you can see migrations table created success message and seeded tables
 Note that the installer performs basic configuration, required to get Faveo up and running. Further configuration is required post-install, make the system fully functional.
 
 To use Faveo following configuration needs to be done post install
-- Set [Cron](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler) URL
-- Configure [email](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Attaching-an-email-address-with-Faveo)
+- Set [Cron](https://github.com/ladybirdweb/faveo-servicedesk-community/wiki/Cron-Job-or-any-Job-scheduler) URL
+- Configure [email](https://github.com/ladybirdweb/faveo-servicedesk-community/wiki/Attaching-an-email-address-with-Faveo)
