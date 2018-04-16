@@ -5,12 +5,12 @@ This document will list steps on how to install **Faveo Servicedesk ** on a new 
 We will install following dependencies in order to make Faveo Helpdesk work:
 - Apache
 - PHP 5.6
-- PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
+- PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-servicedesk-community/wiki/Server-Requirements)
 - MySQL
 - Composer
 - Cron Job
 
-Read the detailed list of [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
+Read the detailed list of [server requirement](https://github.com/ladybirdweb/faveo-servicedesk-community/wiki/Server-Requirements)
 
 We are using vi editor throughout to open and edit file, you can use nano editor also
 
