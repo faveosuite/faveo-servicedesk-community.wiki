@@ -1,4 +1,4 @@
-These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements).
+These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-servicedesk-community/wiki/Server-Requirements).
 
 **Faveo Installation through GUI install wizard:**
 
@@ -29,5 +29,5 @@ Congratulations! Faveo is installed and operational! Go to browser and open Fave
 Note that the installer performs basic configuration, required to get Faveo up and running. Further configuration is required post-install, make the system fully functional.
 
 To use Faveo following configuration needs to be done post install
-- Set [Cron](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler) URL
-- Configure [email](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Attaching-an-email-address-with-Faveo)
+- Set [Cron](https://github.com/ladybirdweb/faveo-servicedesk-community/wiki/Cron-Job-or-any-Job-scheduler) URL
+- Configure [email](https://github.com/ladybirdweb/faveo-servicedesk-community/wiki/Attaching-an-email-address-with-Faveo)
